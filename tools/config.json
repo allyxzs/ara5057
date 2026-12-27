@@ -1,0 +1,33 @@
+{
+ "n": 5057,
+ "name": "Kids Animation Chronicler",
+ "function": "kids animation chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#06d6a0",
+ "layout": "page",
+ "port": 50570,
+ "defaults": [
+  26.0,
+  6.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  19.5,
+  2.79,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (kids' episodes)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"56\" r=\"34\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\"/><circle cx=\"48\" cy=\"50\" r=\"4\" fill=\"#06d6a0\"/><circle cx=\"72\" cy=\"50\" r=\"4\" fill=\"#06d6a0\"/><path d=\"M46 66 q14 12 28 0 M60 22 v-10 M34 32 l-8-8 M86 32 l8-8\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
